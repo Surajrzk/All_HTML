@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Order/Unorder/Nested List</title>
+    </head>
+
+    <body>
+        <!-- The <details> tag in HTML is used to create a collapsible section that users can open and close to show or hide content. -->
+        <details>
+            <summary>Unorder List (ul)</summary>
+            <ul type="disc">
+                <li>Home</li>
+                <li>About</li>
+            </ul>
+
+            <ul type="Circle">
+                <li>Home</li>
+                <li>About</li>
+            </ul>
+
+            <ul type="square">
+                <li>Home</li>
+                <li>About</li>
+            </ul>
+
+            Nested Unorder List
+            <ul type="disc">
+                <li>DSA
+                    <ul>
+                        <li>Array</li>
+                        <li>Linked List</li>
+                        <li>Stack</li>
+                        <li>Queue</li>
+                    </ul>
+                </li>
+                <li>Web Technologies
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </li>
+                <li>Aptitude</li>
+                <li>Gate</li>
+                <li>Placement</li>
+            </ul>
+        </details>
+
+        <details>
+            <summary>Nested List</summary>
+            <ol>
+                <li>
+                    Web depeloment
+                    <ol>
+                        <li>
+                            Frontend
+                            <ol>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ol>
+                        </li>
+                        <li>
+                            Backend
+                            <ol>
+                                <li>Node.js</li>
+                                <li>Python</li>
+                                <li>PHP</li>
+                            </ol>
+                        </li>
+                    </ol>
+                </li>
+
+                <li>
+                    Data Science
+                    <ol>
+                        <li>Data Analysis</li>
+                        <li>Machin Learning</li>
+                        <li>Deep Learning</li>
+                    </ol>
+                </li>
+            </ol>
+        </details>
+        <details>
+            <summary>Description List (dl, dt(title/term), dd(define))</summary>
+
+            Description List (dl, dt(title/term), dd(define))
+            <dl>
+                <dt>Html</dt>
+                <dd>
+                    Our step-by-step guide teaches you the basics of HTML and
+                    how to build your first website.
+                    That means how to layout an HTML page, how to add text and
+                    images, how to add headings and text formatting, and how to
+                    use tables.
+                </dd>
+                <dt>CSS</dt>
+                <dd>
+                    Our step-by-step guide teaches you the basics of HTML and
+                    how to build your first website.
+                    That means how to layout an HTML page, how to add text and
+                    images, how to add headings and text formatting, and how to
+                    use tables.
+                </dd>
+            </dl>
+        </details>
+        <details>
+            <summary>Suraj</summary>
+        </details>
+
+        <h2>FAQ Section</h2>
+
+        <details>
+            <summary>What is HTML?</summary>
+            <p>HTML is used to create web pages.</p>
+        </details>
+
+        <details>
+            <summary>What is CSS?</summary>
+            <p>CSS is used for styling web pages.</p>
+        </details>
+
+    </body>
+
+</html>
